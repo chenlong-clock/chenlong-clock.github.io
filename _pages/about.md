@@ -194,6 +194,44 @@ redirect_from:
       <p class="rp-listening-intro">These days I’m focusing on long, slow distance training in the pool 🏊 and on my runs 🏃. I listen to all kinds of music, and lately I’ve had Fishmans’ <i>Uchu Nippon Setagaya</i> on repeat. Music recommendations are always welcome.</p>
       <ul class="rp-records" id="rp-records" aria-label="Record collection" tabindex="0">
         <li>
+          <a class="rp-record" href="https://music.apple.com/us/album/in-rainbows/1109714933" target="_blank" rel="noopener noreferrer">
+            <img src="{{ '/assets/images/records/radiohead-in-rainbows.webp' | relative_url }}" alt="" width="400" height="400" loading="lazy" decoding="async">
+            <span class="rp-record-title" lang="en">In Rainbows</span>
+            <span class="rp-record-artist">Radiohead · 2007</span>
+          </a>
+        </li>
+        <li>
+          <a class="rp-record" href="https://music.apple.com/us/album/son-of-spergy/1839352404" target="_blank" rel="noopener noreferrer">
+            <img src="{{ '/assets/images/records/daniel-caesar-son-of-spergy.webp' | relative_url }}" alt="" width="400" height="400" loading="lazy" decoding="async">
+            <span class="rp-record-title" lang="en">Son Of Spergy</span>
+            <span class="rp-record-artist">Daniel Caesar · 2025</span>
+          </a>
+        </li>
+        <li>
+          <a class="rp-record" href="https://music.apple.com/us/album/for-long-tomorrow/341744545" target="_blank" rel="noopener noreferrer">
+            <img src="{{ '/assets/images/records/toe-for-long-tomorrow.webp' | relative_url }}" alt="" width="400" height="400" loading="lazy" decoding="async">
+            <span class="rp-record-title" lang="en">For Long Tomorrow</span>
+            <span class="rp-record-artist">toe · 2009</span>
+          </a>
+        </li>
+        <li>
+          <a class="rp-record" href="https://music.apple.com/us/album/a-rush-of-blood-to-the-head/1122775993" target="_blank" rel="noopener noreferrer">
+            <span class="rp-record-cover">
+              <img src="{{ '/assets/images/records/coldplay-rush.webp' | relative_url }}" alt="" width="400" height="400" loading="lazy" decoding="async">
+              <video data-src="{{ '/assets/images/records/coldplay-rush.mp4' | relative_url }}" muted loop playsinline preload="none" aria-hidden="true"></video>
+            </span>
+            <span class="rp-record-title" lang="en">A Rush of Blood to the Head</span>
+            <span class="rp-record-artist">Coldplay · 2002</span>
+          </a>
+        </li>
+        <li>
+          <a class="rp-record" href="https://music.apple.com/us/album/wish-you-were-here/1065973975" target="_blank" rel="noopener noreferrer">
+            <img src="{{ '/assets/images/records/pink-floyd-wish.webp' | relative_url }}" alt="" width="400" height="400" loading="lazy" decoding="async">
+            <span class="rp-record-title" lang="en">Wish You Were Here</span>
+            <span class="rp-record-artist">Pink Floyd · 1975</span>
+          </a>
+        </li>
+        <li>
           <a class="rp-record" href="https://music.apple.com/us/album/uchu-nippon-setagaya/1417096546" target="_blank" rel="noopener noreferrer">
             <img src="{{ '/assets/images/records/fishmans-setagaya.webp' | relative_url }}" alt="" width="400" height="400" loading="lazy" decoding="async">
             <span class="rp-record-title">Uchu Nippon Setagaya</span>
