@@ -193,7 +193,7 @@ redirect_from:
 
     <span aria-hidden="true" class="rp-anchor" id="-misc"></span><section id="rp-misc" class="rp-context rp-listening" aria-labelledby="rp-listening-title">
       <h2 id="rp-listening-title">Beyond research</h2>
-      <p class="rp-listening-intro">I play basketball and listen to a lot of Pink Floyd and Yes. Lately I’ve been listening to Fishmans, especially <i>Uchu Nippon Setagaya</i>. Music recommendations are always welcome.</p>
+      <p class="rp-listening-intro">These days I’m focusing on long, slow distance training in the pool 🏊 and on my runs 🏃. I listen to all kinds of music, and lately I’ve had Fishmans’ <i>Uchu Nippon Setagaya</i> on repeat. Music recommendations are always welcome.</p>
       <ul class="rp-records" id="rp-records" aria-label="Record collection" tabindex="0">
         <li>
           <a class="rp-record" href="https://music.apple.com/us/album/uchu-nippon-setagaya/1417096546" target="_blank" rel="noopener noreferrer">
@@ -235,7 +235,7 @@ redirect_from:
     </section>
 
 
-    <footer class="rp-footer"><span>© 2026 Chenlong Zhang<span class="okc-theme-credit">visual theme inspired by OK Computer</span></span><div class="rp-footer-links"><span>Off the clock: basketball, music &amp; Pink Floyd.</span><a href="https://chenlong-clock.github.io/cv/" target="_blank" rel="noopener noreferrer">CV ↗</a></div></footer>
+    <footer class="rp-footer"><span>© 2026 Chenlong Zhang<span class="okc-theme-credit">visual theme inspired by OK Computer</span></span><div class="rp-footer-links"><a href="https://chenlong-clock.github.io/cv/" target="_blank" rel="noopener noreferrer">CV ↗</a></div></footer>
     <span class="rp-theme-status" role="status" aria-live="polite"></span>
   </main>
 
