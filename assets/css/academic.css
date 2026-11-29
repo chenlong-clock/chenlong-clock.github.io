@@ -140,7 +140,7 @@ body { margin: 0; }
 #chenlong-homepage .rp-nav { border-bottom: 1px solid var(--rp-line); }
 #chenlong-homepage .rp-nav-inner { min-height: 64px; }
 #chenlong-homepage .rp-brand { font: 500 14px/1.3 "Courier New", monospace; letter-spacing: -.065em; text-transform: lowercase; color: var(--rp-ink); }
-#chenlong-homepage .rp-brand::after { content: " / personal archive"; font-size: 10px; letter-spacing: -.02em; color: var(--rp-muted); }
+#chenlong-homepage .rp-brand::after { content: " / personal website"; font-size: 10px; letter-spacing: -.02em; color: var(--rp-muted); }
 #chenlong-homepage .rp-links { gap: 25px; font: 400 11px/1.5 "Courier New", monospace; text-transform: lowercase; }
 #chenlong-homepage .okc-motion { font: 400 11px/1.5 "Courier New", monospace; background: transparent; padding: 8px 0; border: 0; color: var(--rp-green); text-align: left; white-space: nowrap; }
 #chenlong-homepage .okc-motion::before { content: "[ "; color: var(--rp-muted); }
