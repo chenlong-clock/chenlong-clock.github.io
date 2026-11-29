@@ -202,7 +202,7 @@ redirect_from:
 
     <span aria-hidden="true" class="rp-anchor" id="-misc"></span><section id="rp-misc" class="rp-context rp-listening" aria-labelledby="rp-listening-title">
       <h2 id="rp-listening-title">Beyond research</h2>
-      <p class="rp-listening-intro">These days I’m focusing on long, slow distance training in the pool 🏊 and on my runs 🏃. I listen to all kinds of music, and lately I’ve had Fishmans’ <i>Uchu Nippon Setagaya</i> on repeat. Music recommendations are always welcome.</p>
+      <p class="rp-listening-intro">These days I’m focusing on long, slow distance training in the pool 🏊 and on my runs 🏃. For a little while, that steady rhythm quiets my mind. I listen to all kinds of music, and lately I’ve had Fishmans’ <i>Uchu Nippon Setagaya</i> on repeat. Music recommendations are always welcome.</p>
       <ul class="rp-records" id="rp-records" aria-label="Record collection" tabindex="0">
         <li>
           <a class="rp-record" href="https://music.apple.com/us/album/in-rainbows/1109714933" target="_blank" rel="noopener noreferrer">
