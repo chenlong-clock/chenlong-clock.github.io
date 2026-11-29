@@ -278,6 +278,57 @@ body { margin: 0; }
 #chenlong-homepage .rp-anchor { display: block; height: 0; margin: 0; padding: 0; }
 #chenlong-homepage [id] { scroll-margin-top: 18px; }
 
+/* The question is the disclosure control; the rule and margin echo a paper annotation. */
+#chenlong-homepage .rp-research-note {
+  margin-top: .75rem;
+  border-top: 1px solid var(--rp-line);
+}
+#chenlong-homepage .rp-research-note > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 44px;
+  padding: .375rem 0;
+  list-style: none;
+  color: var(--rp-ink);
+  font: 500 .9375rem/1.5 Arial, Helvetica, sans-serif;
+  cursor: pointer;
+}
+#chenlong-homepage .rp-research-note > summary::-webkit-details-marker { display: none; }
+#chenlong-homepage .rp-research-note > summary:focus-visible,
+#chenlong-homepage .rp-research-note[open] > summary { color: var(--rp-green); }
+@media (hover: hover) {
+  #chenlong-homepage .rp-research-note > summary:hover { color: var(--rp-green); }
+}
+#chenlong-homepage .rp-note-mark {
+  flex: 0 0 .875rem;
+  height: .875rem;
+  display: grid;
+  place-items: center;
+  color: var(--rp-green);
+}
+#chenlong-homepage .rp-note-mark::before,
+#chenlong-homepage .rp-note-mark::after {
+  content: "";
+  grid-area: 1 / 1;
+}
+#chenlong-homepage .rp-note-mark::before { width: .75rem; border-top: 1.5px solid currentColor; }
+#chenlong-homepage .rp-note-mark::after { height: .75rem; border-left: 1.5px solid currentColor; }
+#chenlong-homepage .rp-research-note[open] .rp-note-mark::after { display: none; }
+#chenlong-homepage .rp-note-body {
+  max-width: 66ch;
+  margin: .125rem 0 .75rem;
+  padding-inline-start: .875rem;
+  border-inline-start: 2px solid var(--okc-cyan);
+  color: var(--rp-muted);
+  font-size: .9375rem;
+  line-height: 1.65;
+}
+#chenlong-homepage .rp-note-body p { margin: 0; }
+#chenlong-homepage .rp-note-body p + p { margin-top: .45rem; }
+#chenlong-homepage .rp-note-body a { color: var(--rp-green); text-decoration: underline; text-underline-offset: .16em; }
+
 #chenlong-homepage .rp-finding {
   max-width: 72ch;
   margin: .45rem 0 .25rem;

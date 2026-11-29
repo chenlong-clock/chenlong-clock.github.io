@@ -52,7 +52,7 @@ redirect_from:
           <h3 id="rp-year-2026">2026</h3>
           <ul class="rp-news-events">
             <li><time datetime="2026-11">Nov</time><span><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/">OpenAI</a> and <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/">Google</a> reported Agents’ Last Exam results in their model releases.</span></li>
-            <li><time datetime="2026-08">Aug</time><span>Joined ByteDance Seed’s Horizon RL Team to work on coding agents.</span></li>
+            <li><time datetime="2026-08">Aug</time><span>Joined ByteDance Seed’s Horizon RL Team as a research intern working on coding agents.</span></li>
             <li><time datetime="2026-06">Jun</time><span><a href="https://proceedings.mlr.press/v306/zhang26en.html">Interplay</a> was selected for an ICML Spotlight.</span></li>
             <li><time datetime="2026-06">Jun</time><span>Completed my master’s at the Institute of Automation, Chinese Academy of Sciences.</span></li>
             <li><time datetime="2026-01">Jan</time><span><a href="https://arxiv.org/abs/2603.02024">MMR-Life</a> was accepted to ICLR.</span></li>
@@ -73,7 +73,10 @@ redirect_from:
     <span aria-hidden="true" class="rp-anchor" id="-publications"></span><span aria-hidden="true" class="rp-anchor" id="-selected-publications"></span><section class="rp-section" id="rp-research" aria-labelledby="rp-research-title">
       <div class="rp-section-top"><h2 class="rp-section-title" id="rp-research-title">selected publications<span class="okc-section-mark">01—11</span></h2></div>
       <article class="rp-publication rp-featured"><div class="rp-venue"><span aria-hidden="true" class="okc-track">[01]</span>ICML 2026 <span class="rp-spotlight">Spotlight</span></div><div><h3><a href="https://proceedings.mlr.press/v306/zhang26en.html" target="_blank" rel="noopener noreferrer">On the Interplay of Pre-Training, Mid-Training, and RL on Reasoning Language Models</a></h3><p class="rp-authors"><strong>Charlie Zhang</strong>, Graham Neubig, Xiang Yue</p>
-          <p class="rp-finding">In controlled experiments, RL extended reasoning ability when pre-training left room for improvement and training tasks were near the model’s competence boundary. Transfer to new contexts depended on prior exposure.</p>
+          <details class="rp-research-note">
+            <summary><span>When does RL extend reasoning beyond pre-training?</span><span class="rp-note-mark" aria-hidden="true"></span></summary>
+            <div class="rp-note-body"><p>In controlled experiments, RL extended reasoning ability when pre-training left room for improvement and training tasks were near the model’s competence boundary. Transfer to new contexts depended on prior exposure.</p></div>
+          </details>
           <div class="rp-paper-links"><a href="https://proceedings.mlr.press/v306/zhang26en.html" target="_blank" rel="noopener noreferrer">Paper ↗</a><a href="https://github.com/Interplay-LM-Reasoning/Interplay-LM-Reasoning" target="_blank" rel="noopener noreferrer">Code ↗</a></div></div></article>
       <article class="rp-publication">
         <span class="rp-venue"><span aria-hidden="true" class="okc-track">[02]</span>NeurIPS 2026</span>
@@ -81,6 +84,10 @@ redirect_from:
         <p class="rp-authors">Yiyou Sun, Xinyang Han, Weichen Zhang, et al. (including <strong>Chenlong Zhang</strong>)</p>
         
           <p class="rp-finding">A benchmark for long-horizon professional tasks with verifiable outcomes. Model teams reported ALE results for <a href="https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity" target="_blank" rel="noopener noreferrer">ByteDance’s Seed2.1 Pro</a>, <a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" target="_blank" rel="noopener noreferrer">OpenAI’s GPT-6.2 Astra</a>, <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/" target="_blank" rel="noopener noreferrer">Google’s Gemini 4 Neon</a>, and <a href="https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1" target="_blank" rel="noopener noreferrer">Alibaba’s Qwen4-Max</a>.</p>
+          <details class="rp-research-note">
+            <summary><span>How do we know an agent has finished a long-horizon task?</span><span class="rp-note-mark" aria-hidden="true"></span></summary>
+            <div class="rp-note-body"><p>In the game development tasks, for example, agents set up scenes, place assets, and render the result in Unreal Engine. The finished scene gives evaluators a concrete outcome to check.</p></div>
+          </details>
           <div class="rp-paper-links"><a href="https://arxiv.org/abs/2606.05405" target="_blank" rel="noopener noreferrer">Paper ↗</a><a href="https://neurips.cc/virtual/2026/poster/139517" target="_blank" rel="noopener noreferrer">Conference ↗</a><a href="https://agents-last-exam.org/" target="_blank" rel="noopener noreferrer">Project Page ↗</a></div>
         </div>
       </article>
@@ -89,7 +96,10 @@ redirect_from:
         <div><h3><a href="https://arxiv.org/abs/2606.26300" target="_blank" rel="noopener noreferrer">The Verification Horizon: No Silver Bullet for Coding Agent Rewards</a></h3>
         <p class="rp-authors">Binghai Wang, <strong>Chenlong Zhang</strong>, Dayiheng Liu, Jiajun Zhang, Jiawei Chen, Mingze Li, Mouxiang Chen, Rongyao Fang, Siyuan Zhang, Xuwu Wang, Yuheng Jing, Zeyao Ma, Zeyu Cui</p>
         
-          <p class="rp-finding">At Qwen, I built monitors for reward hacking. Our report compares four ways of checking whether a coding agent completed its task.</p>
+          <details class="rp-research-note">
+            <summary><span>When a coding agent earns a reward, did it actually solve the task?</span><span class="rp-note-mark" aria-hidden="true"></span></summary>
+            <div class="rp-note-body"><p>At Qwen, I built monitors to catch coding agents exploiting their training rewards. In this report, we studied four ways to verify an agent’s work and examined where each gives a misleading signal.</p></div>
+          </details>
           <div class="rp-paper-links"><a href="https://arxiv.org/abs/2606.26300" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></div>
       </article>
       <article class="rp-publication rp-compact">
