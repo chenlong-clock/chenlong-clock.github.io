@@ -31,7 +31,6 @@ redirect_from:
         <h1 class="rp-name" id="rp-name"><span>chenlong zhang</span><span aria-hidden="true" class="okc-name-echo">chenlong zhang</span><span class="rp-chinese" lang="zh">张晨龙</span></h1>
 
         <p class="rp-bio rp-research-lead">I study how training can push the frontier of what language models can do. I’m particularly interested in how feedback from environments, past experience, and experts shapes the way agents reason and act.</p>
-        <p class="rp-bio rp-background">At <strong>ByteDance Seed</strong>, I focus on how to use experience during reinforcement learning to push the limits of what models can achieve.</p>
         <p class="rp-interests"><strong>Research interests: </strong>Agentic RL · Coding Agents · RL Scaling</p>
         <div class="rp-actions">
           <a class="rp-action" href="/cv/" target="_blank" rel="noopener noreferrer">CV <span aria-hidden="true">↗</span></a>
