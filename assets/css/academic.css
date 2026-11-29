@@ -71,7 +71,7 @@ body { margin: 0; }
 #chenlong-homepage .rp-archive { margin-top: 10px; }
 #chenlong-homepage .rp-archive > summary { width: fit-content; font-size: 12px; color: var(--rp-muted); padding: 5px 0; }
 #chenlong-homepage .rp-archive-list { margin-top: 9px; }
-#chenlong-homepage .rp-profile { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 50px; border-top: 1px solid var(--rp-line); margin-top: 16px; padding-top: 30px; }
+#chenlong-homepage .rp-profile { border-top: 1px solid var(--rp-line); margin-top: 16px; padding-top: 30px; }
 #chenlong-homepage .rp-profile h2 { margin-bottom: 22px; }
 #chenlong-homepage .rp-entry { margin-bottom: 22px; }
 #chenlong-homepage .rp-entry-date { font-size: 11px; color: var(--rp-muted); margin-bottom: 5px; }
@@ -91,7 +91,6 @@ body { margin: 0; }
   #chenlong-homepage .rp-name { font-size: 30px; }
   #chenlong-homepage .rp-chinese { font-size: 14px; margin-left: 10px; }
   #chenlong-homepage .rp-publication, #chenlong-homepage .rp-update { grid-template-columns: 92px minmax(0, 1fr); gap: 16px; }
-  #chenlong-homepage .rp-profile { gap: 32px; }
 }
 @container (max-width: 590px) {
   #chenlong-homepage .rp-wrap { padding: 0 22px; }
@@ -117,7 +116,6 @@ body { margin: 0; }
   #chenlong-homepage .rp-publication h3 { font-size: 15px; }
   #chenlong-homepage .rp-authors { font-size: 12px; }
   #chenlong-homepage .rp-update { grid-template-columns: 65px minmax(0, 1fr); gap: 13px; }
-  #chenlong-homepage .rp-profile { grid-template-columns: minmax(0, 1fr); gap: 13px; }
   #chenlong-homepage .rp-footer { flex-direction: column; gap: 10px; }
 }
 @media (pointer: coarse) {
@@ -174,10 +172,8 @@ body { margin: 0; }
 #chenlong-homepage .rp-section-title { border-bottom: 1px solid var(--rp-green); font: 400 14px/1.6 "Courier New", monospace; text-transform: lowercase; letter-spacing: -.025em; display: flex; justify-content: space-between; gap: 16px; padding-bottom: 10px; }
 #chenlong-homepage .okc-section-mark { font-size: 10px; color: var(--rp-muted); letter-spacing: .02em; align-self: center; white-space: nowrap; }
 #chenlong-homepage .rp-publication { position: relative; grid-template-columns: 107px minmax(0, 1fr); gap: 22px; padding: 24px 0; border-bottom: 1px solid var(--rp-line); }
-#chenlong-homepage .rp-publication::after { content: ""; position: absolute; left: 129px; bottom: -1px; width: 0; height: 1px; background: var(--rp-green); transition: width 360ms ease-out; pointer-events: none; }
-#chenlong-homepage[data-motion="on"] .rp-publication:hover::after, #chenlong-homepage[data-motion="on"] .rp-publication:focus-within::after { width: calc(100% - 129px); }
-#chenlong-homepage .rp-publication > div { transition: transform 300ms ease-out; }
-#chenlong-homepage[data-motion="on"] .rp-publication:hover > div { transform: translateX(2px); }
+#chenlong-homepage .rp-publication::after { content: ""; grid-column: -2 / -1; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; background: var(--rp-green); transform: scaleX(0); transform-origin: left; transition: transform 360ms ease-out; pointer-events: none; }
+#chenlong-homepage[data-motion="on"] .rp-publication:hover::after, #chenlong-homepage[data-motion="on"] .rp-publication:focus-within::after { transform: scaleX(1); }
 #chenlong-homepage .rp-venue { font: 400 11px/1.7 "Courier New", monospace; color: var(--rp-muted); }
 #chenlong-homepage .okc-track { display: block; font: 400 11px/1.6 "Courier New", monospace; color: var(--rp-green); margin-bottom: 5px; }
 #chenlong-homepage .rp-spotlight { font: 400 10px/1.6 "Courier New", monospace; color: var(--okc-red); display: block; width: fit-content; border-bottom: 1px solid color-mix(in srgb, var(--okc-red) 38%, transparent); margin-top: 2px; }
@@ -222,9 +218,8 @@ body { margin: 0; }
   #chenlong-homepage .rp-portrait { margin-top: 48px; }
   #chenlong-homepage .rp-portrait img { width: 92px; height: 113px; }
   #chenlong-homepage .rp-chinese { font-size: 12px; margin-left: 11px; }
-  #chenlong-homepage .rp-publication, #chenlong-homepage .rp-update { grid-template-columns: 92px minmax(0,1fr); gap: 18px; }
-  #chenlong-homepage .rp-publication::after { left: 110px; }
-  #chenlong-homepage[data-motion="on"] .rp-publication:hover::after { width: calc(100% - 110px); }
+  #chenlong-homepage .rp-publication { grid-template-columns: 107px minmax(0,1fr); gap: 18px; }
+  #chenlong-homepage .rp-update { grid-template-columns: 92px minmax(0,1fr); gap: 18px; }
 }
 @container (max-width: 590px) {
   #chenlong-homepage .rp-wrap { padding: 0 22px; }
@@ -253,8 +248,6 @@ body { margin: 0; }
   #chenlong-homepage .rp-venue { display: flex; align-items: baseline; flex-wrap: wrap; gap: 10px; }
   #chenlong-homepage .okc-track { display: inline; margin: 0 2px 0 0; }
   #chenlong-homepage .rp-spotlight { margin: 0; }
-  #chenlong-homepage .rp-publication::after { left: 0; }
-  #chenlong-homepage[data-motion="on"] .rp-publication:hover::after { width: 100%; }
   #chenlong-homepage .rp-publication h3 { font-size: 15px; }
   #chenlong-homepage .rp-section-title { font-size: 13px; }
   #chenlong-homepage .okc-section-mark { font-size: 9px; }
@@ -307,10 +300,11 @@ body { margin: 0; }
 #chenlong-homepage .rp-news-events a:hover,
 #chenlong-homepage .rp-credentials a:hover { text-decoration-color: currentColor; }
 #chenlong-homepage .rp-news-years,
+#chenlong-homepage .rp-profile,
 #chenlong-homepage .rp-background-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.25rem 3rem;
+  gap: 1.25rem clamp(2rem, 4vw, 3rem);
 }
 #chenlong-homepage .rp-news-years { margin-top: .85rem; }
 #chenlong-homepage .rp-news-years h3,
@@ -331,14 +325,15 @@ body { margin: 0; }
   line-height: 1.45;
 }
 #chenlong-homepage .rp-news-events time { color: var(--rp-muted); font: .8125rem/1.6 "Courier New", monospace; }
-#chenlong-homepage .rp-review-state { display: block; color: var(--rp-muted); font-size: .75rem; }
+#chenlong-homepage .rp-review-state { display: block; white-space: nowrap; }
 #chenlong-homepage .rp-background-grid { border-top: 1px solid var(--rp-line); padding: 1.4rem 0 1.8rem; }
 #chenlong-homepage .rp-background-column { position: relative; }
 #chenlong-homepage .rp-background-column h2 { text-transform: lowercase; }
 #chenlong-homepage .rp-credentials li { margin-bottom: .55rem; font-size: .875rem; line-height: 1.5; color: var(--rp-muted); }
 #chenlong-homepage .rp-credentials strong { color: var(--rp-ink); font-weight: 500; }
-@media (max-width: 650px) {
+@container (max-width: 650px) {
   #chenlong-homepage .rp-news-years,
+  #chenlong-homepage .rp-profile,
   #chenlong-homepage .rp-background-grid { grid-template-columns: minmax(0, 1fr); }
 }
 #chenlong-homepage .rp-publication.rp-compact { padding-block: 1rem; }
