@@ -151,8 +151,6 @@ body { margin: 0; }
 #chenlong-homepage .okc-backdrop { position: absolute; inset: -48px -12px -45px 29%; pointer-events: none; z-index: -2; opacity: .63; overflow: hidden; mix-blend-mode: multiply; transform: translate(var(--okc-drift-x, 0px), var(--okc-drift-y, 0px)); transition: transform 900ms cubic-bezier(.15,.6,.2,1); }
 #chenlong-homepage .okc-backdrop img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 70% 50%; }
 #chenlong-homepage .okc-veil { position: absolute; inset: 0; pointer-events: none; z-index: -1; background: linear-gradient(90deg,var(--rp-paper) 0%, color-mix(in srgb,var(--rp-paper) 94%,transparent) 29%, color-mix(in srgb,var(--rp-paper) 58%,transparent) 50%,transparent 74%); }
-#chenlong-homepage .okc-folio { color: var(--rp-green); font: 400 10px/1.5 "Courier New", monospace; letter-spacing: .06em; margin: 0 0 21px; display: flex; align-items: center; gap: 13px; }
-#chenlong-homepage .okc-folio::before { content: ""; width: 21px; height: 1px; background: var(--okc-cyan); }
 #chenlong-homepage .rp-name { position: relative; width: fit-content; max-width: 100%; font-family: Arial, Helvetica, sans-serif; font-size: 48px; font-weight: 400; letter-spacing: -.065em; line-height: 1.04; margin-bottom: 22px; text-transform: lowercase; }
 #chenlong-homepage .rp-chinese { font-size: 13px; margin-left: 13px; letter-spacing: .08em; color: var(--rp-green); }
 #chenlong-homepage .okc-name-echo { position: absolute; inset: 0; pointer-events: none; color: var(--okc-cyan); opacity: 0; }
@@ -162,7 +160,7 @@ body { margin: 0; }
 #chenlong-homepage .rp-interests strong { font-weight: 400; }
 #chenlong-homepage .rp-actions { gap: 24px; margin-top: 22px; }
 #chenlong-homepage .rp-action { color: var(--rp-ink); font: 400 11px/1.8 "Courier New", monospace; text-transform: lowercase; border-bottom: 1px solid var(--rp-line); }
-#chenlong-homepage .rp-portrait { align-self: start; margin-top: 49px; position: relative; border: 1px solid var(--rp-line); padding: 5px; background: var(--rp-paper); }
+#chenlong-homepage .rp-portrait { align-self: start; margin-top: 13px; position: relative; border: 1px solid var(--rp-line); padding: 5px; background: var(--rp-paper); }
 #chenlong-homepage .rp-portrait::before { content: "+"; position: absolute; top: -23px; right: -12px; color: var(--okc-cyan); font: 400 20px/1 "Courier New", monospace; }
 #chenlong-homepage .rp-portrait img { width: 104px; height: 124px; border-radius: 0; filter: none; opacity: 1; }
 #chenlong-homepage .rp-portrait figcaption { font: 400 9px/1.5 "Courier New", monospace; text-transform: lowercase; text-align: right; color: var(--rp-muted); padding-top: 5px; }
@@ -215,7 +213,7 @@ body { margin: 0; }
   #chenlong-homepage .rp-links { gap: 20px; }
   #chenlong-homepage .rp-hero { grid-template-columns: minmax(0,1fr) 104px; gap: 30px; margin: 0 -20px; padding: 42px 20px 36px; min-height: 320px; }
   #chenlong-homepage .rp-name { font-size: 40px; }
-  #chenlong-homepage .rp-portrait { margin-top: 48px; }
+  #chenlong-homepage .rp-portrait { margin-top: 12px; }
   #chenlong-homepage .rp-portrait img { width: 92px; height: 113px; }
   #chenlong-homepage .rp-chinese { font-size: 12px; margin-left: 11px; }
   #chenlong-homepage .rp-publication { grid-template-columns: 107px minmax(0,1fr); gap: 18px; }
@@ -230,10 +228,9 @@ body { margin: 0; }
   #chenlong-homepage .rp-nav-profile { display: none; }
   #chenlong-homepage .rp-hero { grid-template-columns: minmax(0,1fr) 86px; gap: 17px; margin: 0 -15px; padding: 31px 15px 27px; }
   #chenlong-homepage .rp-hero-text { display: contents; }
-  #chenlong-homepage .okc-folio { grid-column: 1/-1; grid-row: 1; font-size: 9px; margin: 0; }
-  #chenlong-homepage .rp-name { grid-column: 1; grid-row: 2; font-size: 36px; margin: 8px 0 0; align-self: center; }
+  #chenlong-homepage .rp-name { grid-column: 1; grid-row: 1; font-size: 36px; margin: 8px 0 0; align-self: center; }
   #chenlong-homepage .rp-chinese { display: block; font-size: 12px; margin: 13px 0 0; }
-  #chenlong-homepage .rp-portrait { grid-column: 2; grid-row: 2; margin: 0; padding: 4px; }
+  #chenlong-homepage .rp-portrait { grid-column: 2; grid-row: 1; margin: 0; padding: 4px; }
   #chenlong-homepage .rp-portrait img { width: 76px; height: 94px; }
   #chenlong-homepage .rp-portrait::before { top: -18px; right: -7px; font-size: 16px; }
   #chenlong-homepage .rp-portrait figcaption { font-size: 8px; }

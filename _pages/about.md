@@ -26,7 +26,7 @@ redirect_from:
 
   <main class="rp-wrap">
     <span aria-hidden="true" class="rp-anchor" id="about-me"></span><section class="rp-hero" id="rp-top" aria-labelledby="rp-name"><div aria-hidden="true" class="okc-backdrop"><div class="okc-road-plane"><img decoding="async" src="{{ '/assets/images/motorway.webp' | relative_url }}" alt=""><canvas aria-hidden="true" class="okc-traffic"></canvas></div></div><div aria-hidden="true" class="okc-veil"></div>
-      <div class="rp-hero-text"><p class="okc-folio">RESEARCH / LANGUAGE / LEARNING</p>
+      <div class="rp-hero-text">
 
         <h1 class="rp-name" id="rp-name"><span>chenlong zhang</span><span aria-hidden="true" class="okc-name-echo">chenlong zhang</span><span class="rp-chinese" lang="zh">张晨龙</span></h1>
 
