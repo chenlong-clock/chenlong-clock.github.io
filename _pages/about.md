@@ -245,7 +245,6 @@ redirect_from:
             <span class="rp-record-title" lang="en">Animals</span>
             <span class="rp-record-artist">Pink Floyd · 1977 · 2018 remix</span>
           </a>
-          <span class="rp-record-note">Pigs on the Wing, Parts 1 &amp; 2</span>
         </li>
         <li>
           <a class="rp-record" href="https://music.apple.com/us/album/parachutes/1122782080?i=1122782283" target="_blank" rel="noopener noreferrer">
