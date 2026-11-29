@@ -209,6 +209,13 @@ redirect_from:
           </a>
         </li>
         <li>
+          <a class="rp-record" href="https://music.apple.com/us/album/ok-computer/1097861387" target="_blank" rel="noopener noreferrer">
+            <img src="{{ '/assets/images/records/radiohead-ok-computer.webp' | relative_url }}" alt="" width="500" height="500" loading="lazy" decoding="async">
+            <span class="rp-record-title" lang="en">OK Computer</span>
+            <span class="rp-record-artist">Radiohead · 1997</span>
+          </a>
+        </li>
+        <li>
           <a class="rp-record" href="https://music.apple.com/us/album/the-dark-side-of-the-moon/1065973699" target="_blank" rel="noopener noreferrer">
             <img src="{{ '/assets/images/records/pink-floyd-dark-side.webp' | relative_url }}" alt="" width="400" height="400" loading="lazy" decoding="async">
             <span class="rp-record-title" lang="en">The Dark Side of the Moon</span>
