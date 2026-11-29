@@ -336,6 +336,8 @@ body { margin: 0; }
   font-size: .9375rem;
   line-height: 1.55;
 }
+#chenlong-homepage .rp-coverage { margin: .4rem 0; font-size: .75rem; line-height: 1.6; color: var(--rp-muted); }
+#chenlong-homepage .rp-coverage a,
 #chenlong-homepage .rp-finding a,
 #chenlong-homepage .rp-news-events a,
 #chenlong-homepage .rp-credentials a {
@@ -344,6 +346,7 @@ body { margin: 0; }
   text-decoration-color: var(--rp-line);
   text-underline-offset: .18em;
 }
+#chenlong-homepage .rp-coverage a:hover,
 #chenlong-homepage .rp-finding a:hover,
 #chenlong-homepage .rp-news-events a:hover,
 #chenlong-homepage .rp-credentials a:hover { text-decoration-color: currentColor; }
