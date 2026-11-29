@@ -34,6 +34,7 @@ redirect_from:
         <p class="rp-bio rp-background">At <strong>ByteDance Seed</strong>, I focus on how to use experience during reinforcement learning to push the limits of what models can achieve.</p>
         <p class="rp-interests"><strong>Research interests: </strong>Agentic RL · Coding Agents · RL Scaling</p>
         <div class="rp-actions">
+          <a class="rp-action" href="/cv/" target="_blank" rel="noopener noreferrer">CV <span aria-hidden="true">↗</span></a>
           <a class="rp-action rp-action-primary" href="mailto:charliezhang2023@gmail.com">Email <span aria-hidden="true">↗</span></a>
           <a class="rp-action" href="https://scholar.google.com/citations?hl=en&user=qnOoipoAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a>
           <a class="rp-action" href="https://github.com/chenlong-clock" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
@@ -102,7 +103,7 @@ redirect_from:
       <article class="rp-publication rp-compact">
         <span class="rp-venue"><span aria-hidden="true" class="okc-track">[05]</span>ICLR 2027 <span class="rp-review-state">(under review)</span></span>
         <div><h3><a href="https://openreview.net/forum?id=nsCC8uFBkj" target="_blank" rel="noopener noreferrer">FATE: First Agent Teams Exam</a></h3>
-        <p class="rp-authors">Co-author: <strong>Chenlong Zhang</strong></p>
+        <p class="rp-authors">Tianyi Men, Dongqi Huang, Jinshan Gao, Zhuoran Jin, Lingshuai Wang, Zhitao He, Kejian Zhu, Shaoping Huang, Lu Wang, Longxiang Wang, Yufei Li, Shengjia Hua, Hongbang Yuan, Bingning Wang, Yupu Hao, Yan Zheng, <strong>Chenlong Zhang</strong>, Kang Liu, and Jun Zhao</p>
         <div class="rp-paper-links"><a href="https://openreview.net/forum?id=nsCC8uFBkj" target="_blank" rel="noopener noreferrer">OpenReview ↗</a></div></div>
       </article>
       <article class="rp-publication rp-compact">
@@ -159,8 +160,8 @@ redirect_from:
         <span aria-hidden="true" class="rp-anchor" id="-internships"></span><h2 id="rp-experience">Research experience</h2>
         <div class="rp-entry"><div class="rp-entry-date">August 2026 — present</div><h3>ByteDance Seed</h3><p>Research Intern · Horizon RL Team</p><p>Experience-based RL and harness scaling for coding agents</p></div>
         <div class="rp-entry"><div class="rp-entry-date">January — June 2026</div><h3>Qwen, Alibaba</h3><p>Intern · Post-training<br>Reward-hacking monitors for coding-agent RL</p></div>
-        <div class="rp-entry"><div class="rp-entry-date">June — December 2025</div><h3>Carnegie Mellon University</h3><p>Language Technologies Institute · Research Intern<br>Advised by <a href="https://xiangyue9607.github.io" target="_blank" rel="noopener noreferrer">Xiang Yue</a> and <a href="https://www.phontron.com" target="_blank" rel="noopener noreferrer">Graham Neubig</a></p></div>
-        <div class="rp-entry"><div class="rp-entry-date">February — May 2025</div><h3>HKUST (Guangzhou)</h3><p>Research Intern · Advised by <a href="https://sites.google.com/ucsc.edu/jiahengwei" target="_blank" rel="noopener noreferrer">Jiaheng Wei</a></p></div>
+        <div class="rp-entry"><div class="rp-entry-date">June — December 2025</div><h3>Carnegie Mellon University</h3><p>Language Technologies Institute · Research Intern<br>Advised by <a href="https://xiangyue9607.github.io" target="_blank" rel="noopener noreferrer">Xiang Yue</a> and <a href="https://www.phontron.com" target="_blank" rel="noopener noreferrer">Graham Neubig</a></p><p><a href="https://proceedings.mlr.press/v306/zhang26en.html">Interplay</a> · ICML 2026 Spotlight</p></div>
+        <div class="rp-entry"><div class="rp-entry-date">February — May 2025</div><h3>HKUST (Guangzhou)</h3><p>Research Intern · Advised by <a href="https://sites.google.com/ucsc.edu/jiahengwei" target="_blank" rel="noopener noreferrer">Jiaheng Wei</a></p><p><a href="https://papers.neurips.cc/paper_files/paper/2025/file/3811007a23d95e7e239b6262337b98b9-Paper-Conference.pdf">RULE</a> · NeurIPS 2025</p></div>
         <div class="rp-entry"><div class="rp-entry-date">September 2022 — July 2023</div><h3>NLPR, Institute of Automation, CAS</h3><p>Research Intern · Advised by <a href="https://cpf-nlpr.github.io/" target="_blank" rel="noopener noreferrer">Pengfei Cao</a></p></div>
       </div>
     </section>
@@ -240,7 +241,7 @@ redirect_from:
     </section>
 
 
-    <footer class="rp-footer"><span>© 2026 Chenlong Zhang<span class="okc-theme-credit">visual theme inspired by OK Computer</span></span><div class="rp-footer-links"><span>Off the clock: basketball, music &amp; Pink Floyd.</span><a href="https://chenlong-clock.github.io/cv/" target="_blank" rel="noopener noreferrer">CV archive ↗</a></div></footer>
+    <footer class="rp-footer"><span>© 2026 Chenlong Zhang<span class="okc-theme-credit">visual theme inspired by OK Computer</span></span><div class="rp-footer-links"><span>Off the clock: basketball, music &amp; Pink Floyd.</span><a href="https://chenlong-clock.github.io/cv/" target="_blank" rel="noopener noreferrer">CV ↗</a></div></footer>
     <span class="rp-theme-status" role="status" aria-live="polite"></span>
   </main>
 
