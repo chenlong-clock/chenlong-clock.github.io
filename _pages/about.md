@@ -192,19 +192,13 @@ redirect_from:
     </div>
 
     <span aria-hidden="true" class="rp-anchor" id="-misc"></span><section id="rp-misc" class="rp-context rp-listening" aria-labelledby="rp-listening-title">
-      <div class="rp-listening-head">
-        <h2 id="rp-listening-title">Beyond research</h2>
-        <div class="rp-shelf-controls" hidden>
-          <button type="button" aria-label="Previous record" aria-controls="rp-records"><span aria-hidden="true">‹</span></button>
-          <button type="button" aria-label="Next record" aria-controls="rp-records"><span aria-hidden="true">›</span></button>
-        </div>
-      </div>
-      <p class="rp-listening-intro">I play basketball and listen to a lot of Pink Floyd and Yes. Lately I’ve been listening to Fishmans, especially <i lang="ja">宇宙 日本 世田谷</i>. Music recommendations are always welcome.</p>
+      <h2 id="rp-listening-title">Beyond research</h2>
+      <p class="rp-listening-intro">I play basketball and listen to a lot of Pink Floyd and Yes. Lately I’ve been listening to Fishmans, especially <i>Uchu Nippon Setagaya</i>. Music recommendations are always welcome.</p>
       <ul class="rp-records" id="rp-records" aria-label="Record collection" tabindex="0">
         <li>
           <a class="rp-record" href="https://music.apple.com/us/album/uchu-nippon-setagaya/1417096546" target="_blank" rel="noopener noreferrer">
             <img src="{{ '/assets/images/records/fishmans-setagaya.webp' | relative_url }}" alt="" width="400" height="400" loading="lazy" decoding="async">
-            <span class="rp-record-title" lang="ja">宇宙 日本 世田谷</span>
+            <span class="rp-record-title">Uchu Nippon Setagaya</span>
             <span class="rp-record-artist">Fishmans · 1997</span>
           </a>
         </li>
