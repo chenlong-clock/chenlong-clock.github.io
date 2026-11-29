@@ -339,3 +339,102 @@ body { margin: 0; }
 #chenlong-homepage .rp-note-body p + p { margin-top: .45rem; }
 #chenlong-homepage .rp-note-body a { color: var(--rp-green); text-decoration: underline; text-underline-offset: .16em; }
 #chenlong-homepage .rp-publication.rp-compact { padding-block: 1rem; }
+
+#chenlong-homepage .rp-listening {
+  padding-block: 1.25rem 1.5rem;
+}
+#chenlong-homepage .rp-listening-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+#chenlong-homepage .rp-listening-head h2 {
+  color: var(--rp-ink);
+  font: 400 .875rem/1.6 "Courier New", monospace;
+  text-transform: lowercase;
+}
+#chenlong-homepage .rp-listening-intro {
+  max-width: 65ch;
+  margin: .3rem 0 .75rem;
+  font-size: .9375rem;
+  line-height: 1.55;
+}
+#chenlong-homepage .rp-shelf-controls {
+  display: flex;
+  gap: .25rem;
+}
+#chenlong-homepage .rp-shelf-controls button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--rp-green);
+  font: 400 1.375rem/1 "Courier New", monospace;
+  cursor: pointer;
+}
+#chenlong-homepage .rp-shelf-controls button:disabled { color: var(--rp-muted); opacity: .45; cursor: default; }
+@media (hover: hover) {
+  #chenlong-homepage .rp-shelf-controls button:enabled:hover { background: var(--okc-paper-blue); }
+}
+#chenlong-homepage .rp-listening .rp-records {
+  --record-gap: 1.25rem;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 4 * var(--record-gap)) / 4.35);
+  align-items: start;
+  gap: var(--record-gap);
+  list-style: none;
+  margin: .5rem 0 0;
+  padding: 4px 4px .75rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 4px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--rp-muted) transparent;
+}
+#chenlong-homepage .rp-records:focus-visible { outline: 2px solid var(--rp-green); outline-offset: 2px; }
+#chenlong-homepage .rp-records > li { min-width: 0; margin: 0; scroll-snap-align: start; }
+#chenlong-homepage .rp-listening a.rp-record {
+  display: block;
+  text-decoration: none;
+  color: var(--rp-ink);
+}
+#chenlong-homepage .rp-record:focus-visible { outline-offset: 2px; }
+#chenlong-homepage .rp-record img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  background: var(--okc-paper-blue);
+}
+#chenlong-homepage .rp-record-title {
+  display: block;
+  margin-top: .6rem;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+#chenlong-homepage .rp-record:is(:hover, :focus-visible) .rp-record-title {
+  color: var(--rp-green);
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+#chenlong-homepage .rp-record-artist {
+  display: block;
+  margin-top: .2rem;
+  font: 400 .8125rem/1.45 "Courier New", monospace;
+  color: var(--rp-muted);
+}
+#chenlong-homepage .rp-record-note { display: block; margin-top: .4rem; font-size: .875rem; line-height: 1.45; }
+@media (max-width: 800px) {
+  #chenlong-homepage .rp-listening .rp-records { --record-gap: 1rem; grid-auto-columns: calc((100% - 2 * var(--record-gap)) / 2.4); }
+}
+@media (max-width: 520px) {
+  #chenlong-homepage .rp-listening .rp-records { --record-gap: .875rem; grid-auto-columns: calc((100% - var(--record-gap)) / 1.55); }
+}

@@ -160,7 +160,54 @@ redirect_from:
     </section>
 
     <span aria-hidden="true" class="rp-anchor" id="-honors-and-awards"></span><details id="rp-honors" class="rp-context"><summary class="cursor-interaction">Honors &amp; awards</summary><ul><li><em>Dec. 2025</em> China National Scholarship (<strong>Top 0.2% nationwide</strong>), Ministry of Education</li><li><em>May 2024</em> Merit Student, University of Chinese Academy of Sciences</li><li><em>Jun. 2023</em> Outstanding Graduate, Provincial Education Department</li><li><em>Jun. 2023</em> Excellent Bachelor's Thesis Award, Henan University</li><li><em>Dec. 2022</em> China National Scholarship (<strong>Top 0.2% nationwide</strong>), Ministry of Education</li><li><em>Apr. 2022</em> Excellent Completion, National Undergraduate Innovation and Entrepreneurship Program (Project Leader)</li><li><em>Dec. 2021</em> China National Scholarship (<strong>Top 0.2% nationwide</strong>), Ministry of Education</li><li><em>Jan. 2021</em> Bluesky Scholarship (<strong>Top 0.5%</strong>), Henan University</li><li><em>Dec. 2020</em> China National Scholarship (<strong>Top 0.2% nationwide</strong>), Ministry of Education</li></ul></details>
-    <span aria-hidden="true" class="rp-anchor" id="-academic-services"></span><details id="rp-service" class="rp-context"><summary class="cursor-interaction">Academic service</summary><ul><li>Task Organizer, <strong>SemEval 2026</strong>: Abductive Event Reasoning: Towards Real-World Event Causal Inference for Large Language LLMs</li><li>Task Organizer, <strong>CCKS 2025</strong>: Event Timeline Generation for Social Media</li></ul></details><span aria-hidden="true" class="rp-anchor" id="-misc"></span><details class="rp-context" id="rp-misc"><summary class="cursor-interaction">Beyond research</summary><ul><li><strong>Basketball</strong> and <strong>music</strong> take up a big part of my free time.</li><li>I enjoy English rock, including <strong>Pink Floyd</strong> and <strong>Yes</strong>. Music recommendations are always welcome.</li></ul></details>
+    <span aria-hidden="true" class="rp-anchor" id="-academic-services"></span><details id="rp-service" class="rp-context"><summary class="cursor-interaction">Academic service</summary><ul><li>Task Organizer, <strong>SemEval 2026</strong>: Abductive Event Reasoning: Towards Real-World Event Causal Inference for Large Language LLMs</li><li>Task Organizer, <strong>CCKS 2025</strong>: Event Timeline Generation for Social Media</li></ul></details><span aria-hidden="true" class="rp-anchor" id="-misc"></span><section id="rp-misc" class="rp-context rp-listening" aria-labelledby="rp-listening-title">
+      <div class="rp-listening-head">
+        <h2 id="rp-listening-title">Beyond research</h2>
+        <div class="rp-shelf-controls" hidden>
+          <button type="button" aria-label="Previous record" aria-controls="rp-records"><span aria-hidden="true">‹</span></button>
+          <button type="button" aria-label="Next record" aria-controls="rp-records"><span aria-hidden="true">›</span></button>
+        </div>
+      </div>
+      <p class="rp-listening-intro">I play basketball and listen to a lot of Pink Floyd and Yes. Lately I’ve been listening to Fishmans, especially <i lang="ja">宇宙 日本 世田谷</i>. Music recommendations are always welcome.</p>
+      <ul class="rp-records" id="rp-records" aria-label="Record collection" tabindex="0">
+        <li>
+          <a class="rp-record" href="https://music.apple.com/us/album/uchu-nippon-setagaya/1417096546" target="_blank" rel="noopener noreferrer">
+            <img src="{{ '/assets/images/records/fishmans-setagaya.webp' | relative_url }}" alt="" width="400" height="400" loading="lazy" decoding="async">
+            <span class="rp-record-title" lang="ja">宇宙 日本 世田谷</span>
+            <span class="rp-record-artist">Fishmans · 1997</span>
+          </a>
+        </li>
+        <li>
+          <a class="rp-record" href="https://music.apple.com/us/album/long-season/1416925635" target="_blank" rel="noopener noreferrer">
+            <img src="{{ '/assets/images/records/fishmans-long-season.webp' | relative_url }}" alt="" width="400" height="400" loading="lazy" decoding="async">
+            <span class="rp-record-title" lang="en">LONG SEASON</span>
+            <span class="rp-record-artist">Fishmans · 1996</span>
+          </a>
+        </li>
+        <li>
+          <a class="rp-record" href="https://music.apple.com/us/album/the-dark-side-of-the-moon/1065973699" target="_blank" rel="noopener noreferrer">
+            <img src="{{ '/assets/images/records/pink-floyd-dark-side.webp' | relative_url }}" alt="" width="400" height="400" loading="lazy" decoding="async">
+            <span class="rp-record-title" lang="en">The Dark Side of the Moon</span>
+            <span class="rp-record-artist">Pink Floyd · 1973</span>
+          </a>
+        </li>
+        <li>
+          <a class="rp-record" href="https://music.apple.com/us/album/the-wall/1065975633" target="_blank" rel="noopener noreferrer">
+            <img src="{{ '/assets/images/records/pink-floyd-the-wall.webp' | relative_url }}" alt="" width="400" height="400" loading="lazy" decoding="async">
+            <span class="rp-record-title" lang="en">The Wall</span>
+            <span class="rp-record-artist">Pink Floyd · 1979</span>
+          </a>
+        </li>
+        <li>
+          <a class="rp-record" href="https://music.apple.com/us/album/animals/1065974284" target="_blank" rel="noopener noreferrer">
+            <img src="{{ '/assets/images/records/pink-floyd-animals.webp' | relative_url }}" alt="" width="400" height="400" loading="lazy" decoding="async">
+            <span class="rp-record-title" lang="en">Animals</span>
+            <span class="rp-record-artist">Pink Floyd · 1977</span>
+          </a>
+          <span class="rp-record-note">Pigs on the Wing, Parts 1 &amp; 2</span>
+        </li>
+      </ul>
+    </section>
 
 
     <footer class="rp-footer"><span>© 2026 Chenlong Zhang<span class="okc-theme-credit">visual theme inspired by OK Computer</span></span><div class="rp-footer-links"><span>Off the clock: basketball, music &amp; Pink Floyd.</span><a href="https://chenlong-clock.github.io/cv/" target="_blank" rel="noopener noreferrer">CV archive ↗</a></div></footer>

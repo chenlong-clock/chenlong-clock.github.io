@@ -214,3 +214,46 @@
   if (document.readyState === 'complete') followHash();
   else window.addEventListener('load',followHash,{once:true});
 })();
+
+(function () {
+  const root = document.getElementById('chenlong-homepage');
+  const shelf = root?.querySelector('.rp-listening');
+  if (!shelf) return;
+
+  const list = shelf.querySelector('.rp-records');
+  const controls = shelf.querySelector('.rp-shelf-controls');
+  const [previous, next] = controls.querySelectorAll('button');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const tolerance = 1;
+
+  function updateControls() {
+    const end = list.scrollWidth - list.clientWidth;
+    controls.hidden = end <= tolerance;
+    previous.disabled = list.scrollLeft <= tolerance;
+    next.disabled = list.scrollLeft >= end - tolerance;
+  }
+
+  function moveToAdjacentRecord(direction) {
+    const records = Array.from(list.children);
+    const firstStart = records[0].getBoundingClientRect().left;
+    const starts = records.map(record => record.getBoundingClientRect().left - firstStart);
+    const current = list.scrollLeft;
+    const nextStart = direction > 0
+      ? starts.find(start => start > current + tolerance)
+      : starts.reverse().find(start => start < current - tolerance);
+    const end = list.scrollWidth - list.clientWidth;
+    const destination = nextStart ?? (direction > 0 ? end : 0);
+    const animate = root.dataset.motion === 'on' && !reducedMotion.matches;
+    list.scrollTo({ left: Math.min(destination, end), behavior: animate ? 'smooth' : 'auto' });
+  }
+
+  previous.addEventListener('click', () => moveToAdjacentRecord(-1));
+  next.addEventListener('click', () => moveToAdjacentRecord(1));
+  list.addEventListener('scroll', updateControls, { passive: true });
+  if ('ResizeObserver' in window) {
+    new ResizeObserver(updateControls).observe(list);
+  } else {
+    window.addEventListener('resize', updateControls);
+  }
+  updateControls();
+})();
