@@ -11,6 +11,7 @@
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
   const darkMode = window.matchMedia('(prefers-color-scheme: dark)');
+  const visibleCovers = new Set();
   let on = !reducedMotion.matches;
   let visible = true;
   let frame = 0;
@@ -159,6 +160,30 @@
     frame = 0;previous = 0;
     if (on && visible && !document.hidden) frame = requestAnimationFrame(tick);
   }
+  function syncCover(video) {
+    if (on && !document.hidden && visibleCovers.has(video)) {
+      if (!video.hasAttribute('src')) video.src = video.dataset.src;
+      if (video.paused) video.play().catch(function () {});
+    } else {
+      video.pause();
+      video.classList.remove('is-playing');
+    }
+  }
+  const coverObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      const video = entry.target;
+      if (entry.isIntersecting && entry.intersectionRatio >= .25) visibleCovers.add(video);
+      else visibleCovers.delete(video);
+      syncCover(video);
+    });
+  }, {threshold: [0, .25]});
+  root.querySelectorAll('.rp-record-cover video').forEach(function (video) {
+    video.addEventListener('playing',function () {
+      if (on && !document.hidden && visibleCovers.has(video)) video.classList.add('is-playing');
+    });
+    video.addEventListener('error',function () { video.classList.remove('is-playing'); });
+    coverObserver.observe(video);
+  });
   function setMotion(value, announce) {
     on = value;
     root.dataset.motion = on ? 'on' : 'off';
@@ -171,6 +196,7 @@
     }
     if (announce) status.textContent = on ? 'Decorative motion enabled' : 'Decorative motion paused';
     syncPlayback();
+    visibleCovers.forEach(syncCover);
   }
   resize();
   setMotion(on,false);
@@ -178,7 +204,10 @@
   new IntersectionObserver(function (entries) {
     visible = entries[0].isIntersecting;syncPlayback();
   }, {rootMargin:'80px'}).observe(hero);
-  document.addEventListener('visibilitychange',syncPlayback);
+  document.addEventListener('visibilitychange',function () {
+    syncPlayback();
+    visibleCovers.forEach(syncCover);
+  });
   button.addEventListener('click',function () { setMotion(!on,true); });
   reducedMotion.addEventListener('change',function (e) { setMotion(!e.matches,true); });
   darkMode.addEventListener('change',function () { readPalette();draw(); });

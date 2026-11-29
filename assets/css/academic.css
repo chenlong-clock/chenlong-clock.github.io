@@ -380,6 +380,20 @@ body { margin: 0; }
   object-fit: cover;
   background: var(--okc-paper-blue);
 }
+#chenlong-homepage .rp-record-cover {
+  display: block;
+  position: relative;
+}
+#chenlong-homepage .rp-record-cover video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  pointer-events: none;
+}
+#chenlong-homepage[data-motion="on"] .rp-record-cover video.is-playing { opacity: 1; }
 #chenlong-homepage .rp-record-title {
   display: block;
   margin-top: .6rem;

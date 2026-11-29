@@ -216,26 +216,47 @@ redirect_from:
           </a>
         </li>
         <li>
-          <a class="rp-record" href="https://music.apple.com/us/album/the-dark-side-of-the-moon/1065973699" target="_blank" rel="noopener noreferrer">
-            <img src="{{ '/assets/images/records/pink-floyd-dark-side.webp' | relative_url }}" alt="" width="400" height="400" loading="lazy" decoding="async">
+          <a class="rp-record" href="https://music.apple.com/us/album/the-dark-side-of-the-moon-50th-anniversary-remastered/1665303755" target="_blank" rel="noopener noreferrer">
+            <span class="rp-record-cover">
+              <img src="{{ '/assets/images/records/pink-floyd-dark-side-50.webp' | relative_url }}" alt="" width="400" height="400" loading="lazy" decoding="async">
+              <video data-src="{{ '/assets/images/records/pink-floyd-dark-side-50.mp4' | relative_url }}" muted loop playsinline preload="none" aria-hidden="true"></video>
+            </span>
             <span class="rp-record-title" lang="en">The Dark Side of the Moon</span>
             <span class="rp-record-artist">Pink Floyd · 1973</span>
           </a>
+          <span class="rp-record-note">50th anniversary remaster</span>
         </li>
         <li>
           <a class="rp-record" href="https://music.apple.com/us/album/the-wall/1065975633" target="_blank" rel="noopener noreferrer">
-            <img src="{{ '/assets/images/records/pink-floyd-the-wall.webp' | relative_url }}" alt="" width="400" height="400" loading="lazy" decoding="async">
+            <span class="rp-record-cover">
+              <img src="{{ '/assets/images/records/pink-floyd-the-wall.webp' | relative_url }}" alt="" width="400" height="400" loading="lazy" decoding="async">
+              <video data-src="{{ '/assets/images/records/pink-floyd-the-wall.mp4' | relative_url }}" muted loop playsinline preload="none" aria-hidden="true"></video>
+            </span>
             <span class="rp-record-title" lang="en">The Wall</span>
             <span class="rp-record-artist">Pink Floyd · 1979</span>
           </a>
         </li>
         <li>
-          <a class="rp-record" href="https://music.apple.com/us/album/animals/1065974284" target="_blank" rel="noopener noreferrer">
-            <img src="{{ '/assets/images/records/pink-floyd-animals.webp' | relative_url }}" alt="" width="400" height="400" loading="lazy" decoding="async">
+          <a class="rp-record" href="https://music.apple.com/us/album/animals-2018-remix/1631582682" target="_blank" rel="noopener noreferrer">
+            <span class="rp-record-cover">
+              <img src="{{ '/assets/images/records/pink-floyd-animals-remix.webp' | relative_url }}" alt="" width="420" height="420" loading="lazy" decoding="async">
+              <video data-src="{{ '/assets/images/records/pink-floyd-animals-remix.mp4' | relative_url }}" muted loop playsinline preload="none" aria-hidden="true"></video>
+            </span>
             <span class="rp-record-title" lang="en">Animals</span>
-            <span class="rp-record-artist">Pink Floyd · 1977</span>
+            <span class="rp-record-artist">Pink Floyd · 1977 · 2018 remix</span>
           </a>
           <span class="rp-record-note">Pigs on the Wing, Parts 1 &amp; 2</span>
+        </li>
+        <li>
+          <a class="rp-record" href="https://music.apple.com/us/album/parachutes/1122782080?i=1122782283" target="_blank" rel="noopener noreferrer">
+            <span class="rp-record-cover">
+              <img src="{{ '/assets/images/records/coldplay-parachutes.webp' | relative_url }}" alt="" width="420" height="420" loading="lazy" decoding="async">
+              <video data-src="{{ '/assets/images/records/coldplay-parachutes.mp4' | relative_url }}" muted loop playsinline preload="none" aria-hidden="true"></video>
+            </span>
+            <span class="rp-record-title" lang="en">Parachutes</span>
+            <span class="rp-record-artist">Coldplay · 2000</span>
+          </a>
+          <span class="rp-record-note">Yellow</span>
         </li>
       </ul>
     </section>
