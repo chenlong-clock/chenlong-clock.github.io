@@ -157,7 +157,7 @@ redirect_from:
       </div>
       <div>
         <span aria-hidden="true" class="rp-anchor" id="-internships"></span><h2 id="rp-experience">Research experience</h2>
-        <div class="rp-entry"><div class="rp-entry-date">August 2026 — present</div><h3>ByteDance Seed</h3><p>Research Intern · Horizon RL Team</p><p>Experience-based RL · Harness scaling for a flagship release</p></div>
+        <div class="rp-entry"><div class="rp-entry-date">August 2026 — present</div><h3>ByteDance Seed</h3><p>Research Intern · Horizon RL Team</p><p>Experience-based RL and harness scaling for coding agents</p></div>
         <div class="rp-entry"><div class="rp-entry-date">January — June 2026</div><h3>Qwen, Alibaba</h3><p>Intern · Post-training<br>Reward-hacking monitors for coding-agent RL</p></div>
         <div class="rp-entry"><div class="rp-entry-date">June — December 2025</div><h3>Carnegie Mellon University</h3><p>Language Technologies Institute · Research Intern<br>Advised by <a href="https://xiangyue9607.github.io" target="_blank" rel="noopener noreferrer">Xiang Yue</a> and <a href="https://www.phontron.com" target="_blank" rel="noopener noreferrer">Graham Neubig</a></p></div>
         <div class="rp-entry"><div class="rp-entry-date">February — May 2025</div><h3>HKUST (Guangzhou)</h3><p>Research Intern · Advised by <a href="https://sites.google.com/ucsc.edu/jiahengwei" target="_blank" rel="noopener noreferrer">Jiaheng Wei</a></p></div>
