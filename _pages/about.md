@@ -161,7 +161,6 @@ redirect_from:
         <div class="rp-entry"><div class="rp-entry-date">January — June 2026</div><h3>Qwen, Alibaba</h3><p>Intern · Post-training<br>Reward-hacking monitors for coding-agent RL</p></div>
         <div class="rp-entry"><div class="rp-entry-date">June — December 2025</div><h3>Carnegie Mellon University</h3><p>Language Technologies Institute · Research Intern<br>Advised by <a href="https://xiangyue9607.github.io" target="_blank" rel="noopener noreferrer">Xiang Yue</a> and <a href="https://www.phontron.com" target="_blank" rel="noopener noreferrer">Graham Neubig</a></p><p><a href="https://proceedings.mlr.press/v306/zhang26en.html">Interplay</a> · ICML 2026 Spotlight</p></div>
         <div class="rp-entry"><div class="rp-entry-date">February — May 2025</div><h3>HKUST (Guangzhou)</h3><p>Research Intern · Advised by <a href="https://sites.google.com/ucsc.edu/jiahengwei" target="_blank" rel="noopener noreferrer">Jiaheng Wei</a></p><p><a href="https://papers.neurips.cc/paper_files/paper/2025/file/3811007a23d95e7e239b6262337b98b9-Paper-Conference.pdf">RULE</a> · NeurIPS 2025</p></div>
-        <div class="rp-entry"><div class="rp-entry-date">September 2022 — July 2023</div><h3>NLPR, Institute of Automation, CAS</h3><p>Research Intern · Advised by <a href="https://cpf-nlpr.github.io/" target="_blank" rel="noopener noreferrer">Pengfei Cao</a></p></div>
       </div>
     </section>
 
