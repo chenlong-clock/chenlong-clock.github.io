@@ -111,13 +111,13 @@ redirect_from:
 
     </article>
       <article class="rp-publication rp-compact">
-        <span class="rp-venue"><span aria-hidden="true" class="okc-track">[05]</span>ICLR 2027 <span class="rp-review-state">(under review)</span></span>
+        <span class="rp-venue"><span aria-hidden="true" class="okc-track">[05]</span>ICLR 2027</span>
         <div><h3><a href="https://openreview.net/forum?id=nsCC8uFBkj" target="_blank" rel="noopener noreferrer">FATE: First Agent Teams Exam</a></h3>
         <p class="rp-authors">Tianyi Men, Dongqi Huang, Jinshan Gao, Zhuoran Jin, Lingshuai Wang, Zhitao He, Kejian Zhu, Shaoping Huang, Lu Wang, Longxiang Wang, Yufei Li, Shengjia Hua, Hongbang Yuan, Bingning Wang, Yupu Hao, Yan Zheng, <strong>Chenlong Zhang</strong>, Kang Liu, and Jun Zhao</p>
         <div class="rp-paper-links"><a href="https://openreview.net/forum?id=nsCC8uFBkj" target="_blank" rel="noopener noreferrer">OpenReview ↗</a></div></div>
       </article>
       <article class="rp-publication rp-compact">
-        <span class="rp-venue"><span aria-hidden="true" class="okc-track">[06]</span>ICLR 2027 <span class="rp-review-state">(under review)</span></span>
+        <span class="rp-venue"><span aria-hidden="true" class="okc-track">[06]</span>ICLR 2027</span>
         <div><h3><a href="https://arxiv.org/abs/2611.07226" target="_blank" rel="noopener noreferrer">Loopback Transformer: Towards a Unified View of Residual Looped Transformers</a></h3>
         <p class="rp-authors">Xuan Ouyang, Zefan Cai, <strong>Chenlong Zhang</strong>, Cheng Luo, Ke Wan, Junjie Hu</p>
         <div class="rp-paper-links"><a href="https://arxiv.org/abs/2611.07226" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></div>
